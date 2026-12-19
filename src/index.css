@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    color: #091727;
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Custom utility styling matching the crisp alpine reference */
+.hero-sky-overlay {
+  background: linear-gradient(
+    102deg,
+    rgba(0, 74, 146, 0.72) 0%,
+    rgba(0, 92, 174, 0.42) 38%,
+    rgba(0, 98, 184, 0.08) 64%,
+    rgba(0, 56, 114, 0.14) 100%
+  );
+}
+
+.hero-bottom-mist {
+  background: linear-gradient(
+    to top,
+    #f2f8ff 0%,
+    rgba(242, 248, 255, 0.88) 14%,
+    rgba(232, 244, 254, 0.42) 34%,
+    rgba(232, 244, 254, 0) 68%
+  );
+}
+
+.hero-top-vignette {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 58, 118, 0.48) 0%,
+    rgba(0, 68, 136, 0.16) 45%,
+    rgba(0, 68, 136, 0) 100%
+  );
+}
+
+.glass-pill-cta {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f6fc 100%);
+  box-shadow: 0 12px 30px -8px rgba(0, 38, 82, 0.38), inset 0 1px 0 rgba(255, 255, 255, 1), inset 0 -2px 6px rgba(176, 206, 236, 0.38);
+}
+
+.glass-pill-cta:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #e7f2fd 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 16px 34px -8px rgba(0, 38, 82, 0.44), inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
