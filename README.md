@@ -93,5 +93,10 @@ npm run build
 
 ## 📄 Live demo
 
-check out the deployed site here: himvaya-9z951k1a9-jyotirmoy911.vercel.app
+check out the deployed site here: 
+```bash
+himvaya-9z951k1a9-jyotirmoy911.vercel.app
+
+```
+
 
