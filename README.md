@@ -174,13 +174,11 @@ Through this project, the following concepts and skills are explored:
 
 ## 👨‍💻 10. Developer Information
 
-**Developed by:** Jyotirmoy Das
+**Developed by:** Jyotirmoy Das, Vivek Barman, Priti Patgiri
 
 **Project Name:** Himvaya
 
 **Project Category:** Travel & Tourism Website
-
-**Development Tools:** Antigravity IDE, Git, GitHub and Vercel.
 
 **GitHub:** https://github.com/jyotirmoy911
 
@@ -191,5 +189,4 @@ Through this project, the following concepts and skills are explored:
   <br/>
   <i>Discover the mountains. Experience the journey.</i>
   <br/><br/>
-  Made with ❤️ by Jyotirmoy Das
 </p>
