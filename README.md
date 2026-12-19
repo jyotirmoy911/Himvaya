@@ -174,7 +174,7 @@ Through this project, the following concepts and skills are explored:
 
 ## 👨‍💻 10. Developer Information
 
-**Developed by:** Jyotirmoy Das, Vivek Barman, Priti Patgiri
+**Developed by:** Jyotirmoy Das, Vivek barman, Priti Patgiri
 
 **Project Name:** Himvaya
 
