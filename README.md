@@ -91,17 +91,7 @@ npm run build
 
 ---
 
-## 📄 License
+## 📄 Live demo
 
-This project is open source and available for personal and educational use.
+check out the deployed site here: himvaya-9z951k1a9-jyotirmoy911.vercel.app
 
-```
-
-Once you save it as `README.md` inside `project 1`, push it to GitHub with:
-
-```bash
-git add README.md
-git commit -m "Add README with emojis"
-git push
-
-```
